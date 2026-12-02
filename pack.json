@@ -2,7 +2,7 @@
  "schema": 1,
  "name": "AURN",
  "title": "The Sundered Reach of Aurn",
- "version": "2026.11.22-roads",
+ "version": "2026.12.02-roads",
  "minecraft": "1.21.1",
  "loader": {
   "type": "neoforge",
@@ -12717,8 +12717,8 @@
   },
   {
    "path": "mods/aurnplan-0.1.0.jar",
-   "sha1": "814774ee200430e046e161cf1a130cd820c46034",
-   "size": 96833,
+   "sha1": "83da30e9ad7de8672cb94c95c1b665284bd364f8",
+   "size": 97279,
    "mode": "sync",
    "hosted": true
   },
