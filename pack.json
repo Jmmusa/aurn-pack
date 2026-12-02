@@ -2,7 +2,7 @@
  "schema": 1,
  "name": "AURN",
  "title": "The Sundered Reach of Aurn",
- "version": "2026.12.02-roads",
+ "version": "2026.12.02-creator",
  "minecraft": "1.21.1",
  "loader": {
   "type": "neoforge",
@@ -12703,8 +12703,8 @@
   },
   {
    "path": "mods/aurnfolk-1.0.0.jar",
-   "sha1": "9b719dd81aff2342a13cfaad58155051bba10ad3",
-   "size": 3661887,
+   "sha1": "bf954a5a2694ec75adaac4fd62428b1393a7f34e",
+   "size": 3534779,
    "mode": "sync",
    "hosted": true
   },
