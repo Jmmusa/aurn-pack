@@ -2,7 +2,7 @@
  "schema": 1,
  "name": "AURN",
  "title": "The Sundered Reach of Aurn",
- "version": "2026.12.02-hair",
+ "version": "2026.12.02-hair2",
  "minecraft": "1.21.1",
  "loader": {
   "type": "neoforge",
@@ -12703,8 +12703,8 @@
   },
   {
    "path": "mods/aurnfolk-1.0.0.jar",
-   "sha1": "7620a4b096fabd7375ae767ba92b8a8f752e992a",
-   "size": 3617938,
+   "sha1": "dab1b5767949bf1f100e5ee2b8b0b9ca5d33ee5d",
+   "size": 3624341,
    "mode": "sync",
    "hosted": true
   },
