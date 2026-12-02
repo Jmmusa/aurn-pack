@@ -2,7 +2,7 @@
  "schema": 1,
  "name": "AURN",
  "title": "The Sundered Reach of Aurn",
- "version": "2026.12.02-hair2",
+ "version": "2026.12.02-classes",
  "minecraft": "1.21.1",
  "loader": {
   "type": "neoforge",
@@ -42,8 +42,8 @@
  ],
  "bundles": {
   "_bundles/config.bin.gz": {
-   "sha1": "b00850309e80de559aa37f37a9d3b939945455a5",
-   "size": 1737884,
+   "sha1": "2e2a7c7c31c8c4032404239419a3f03be4bb7c4e",
+   "size": 1737891,
    "files": 1477
   },
   "_bundles/resourcepacks_AURN_Monarch_Arsenal.bin.gz": {
@@ -8777,8 +8777,8 @@
   },
   {
    "path": "config/neoorigins/admin.toml",
-   "sha1": "8489d4b2a03efbfdf36e5b9bdded6e5c082256a2",
-   "size": 3360,
+   "sha1": "78a5ab25055ceb554eb0b636692f31442b8e2bd3",
+   "size": 3308,
    "mode": "config",
    "hosted": true,
    "bundle": "_bundles/config.bin.gz"
@@ -12703,8 +12703,8 @@
   },
   {
    "path": "mods/aurnfolk-1.0.0.jar",
-   "sha1": "dab1b5767949bf1f100e5ee2b8b0b9ca5d33ee5d",
-   "size": 3624341,
+   "sha1": "f7d7305007d3c6b4f13474af6895c47d6dc66653",
+   "size": 3526049,
    "mode": "sync",
    "hosted": true
   },

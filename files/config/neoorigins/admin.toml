@@ -16,7 +16,7 @@ debug_hud = false
 #re-pick, or /neoorigins reset. Operators in creative mode (and /neoorigins set)
 #bypass the lock and take over the claim.
 #Format: list of layer IDs. Example: ["neoorigins:origin"]
-unique_origin_layers = []
+unique_origin_layers = ["aurn:class"]
 
 #Per-power dimension restrictions.
 #Powers listed here will be disabled when the player is in the specified dimension(s).
