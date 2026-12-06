@@ -168,6 +168,20 @@
       ],
       "shields": []
     },
+    "thalassi": {
+      "weapons": [
+        "minecraft:trident",
+        "minecraft:trident",
+        "minecraft:trident",
+        "cataclysm:coral_spear",
+        "cataclysm:coral_spear",
+        "iceandfire:tide_trident",
+        "simplyswords:dreadtide",
+        "simplyswords:iron_spear",
+        "antiquelegacy:iron_antique_spear"
+      ],
+      "shields": []
+    },
     "emberkin": {
       "weapons": [
         "darkagesarmory:steel_sutton_hoo_axe",
@@ -10091,6 +10105,111 @@
           "quest": "lanqiye",
           "home_radius": 8,
           "title": "Sect Master of the Azure Sect"
+        },
+        {
+          "race": "citizen",
+          "role": "noble",
+          "weight": 0,
+          "group": [
+            1,
+            1
+          ],
+          "time": "any",
+          "skin_set": "citizen/sazane/leader",
+          "unique": true,
+          "home": [
+            -7268,
+            266,
+            -4772
+          ],
+          "name": "Elder Gu Hanxue",
+          "quest": "gu_hanxue",
+          "home_radius": 8,
+          "title": "who survived the purge"
+        },
+        {
+          "race": "citizen",
+          "role": "noble",
+          "weight": 0,
+          "group": [
+            1,
+            1
+          ],
+          "time": "any",
+          "skin_set": "citizen/sazane/leader",
+          "unique": true,
+          "home": [
+            -884,
+            96,
+            1516
+          ],
+          "name": "Old Mother Lian",
+          "quest": "mother_lian",
+          "home_radius": 8,
+          "title": "of the Hundred-Poison Valley"
+        },
+        {
+          "race": "citizen",
+          "role": "noble",
+          "weight": 0,
+          "group": [
+            1,
+            1
+          ],
+          "time": "any",
+          "skin_set": "citizen/sazane/leader",
+          "unique": true,
+          "home": [
+            -164,
+            408,
+            2476
+          ],
+          "name": "Hermit Yun Qingtian",
+          "quest": "yun_qingtian",
+          "home_radius": 8,
+          "title": "the Star-Reader"
+        },
+        {
+          "race": "citizen",
+          "role": "noble",
+          "weight": 0,
+          "group": [
+            1,
+            1
+          ],
+          "time": "any",
+          "skin_set": "citizen/knight",
+          "unique": true,
+          "home": [
+            -969,
+            -999,
+            23
+          ],
+          "name": "Edric Hale",
+          "quest": "edric",
+          "home_radius": 8,
+          "title": "Warden of the Roads"
+        },
+        {
+          "race": "citizen",
+          "role": "noble",
+          "weight": 0,
+          "group": [
+            1,
+            1
+          ],
+          "time": "any",
+          "skin_set": "reaver/leader",
+          "unique": true,
+          "home": [
+            -1410,
+            -999,
+            -6230
+          ],
+          "name": "Hrothgar the Unbowed",
+          "quest": "hrothgar",
+          "home_radius": 8,
+          "title": "Chief of the Old Clans"
         }
       ]
     },
@@ -15376,41 +15495,241 @@
       "sovereign"
     ],
     "gate_guards": {
-      "dusk": {
-        "race": "duskborn",
-        "skin_set": "duskborn/knight",
+      "nasiri": {
+        "race": "nasiri",
+        "skin_set": "nasiri/knight",
         "role": "guard",
         "arms": {
           "weapons": [
-            "darkestsouls:crystalian_chakram",
-            "darkestsouls:crystalian_small_chakram",
-            "wom:emerald_chakra",
-            "simplyswords:iron_rapier",
-            "refm:iron_rapier",
-            "magistuarmoryaddon:steel_rapier"
+            "hamzabus_ottoman_mod:kilij",
+            "hamzabus_ottoman_mod:yatagan",
+            "knightsheraldry:scimitar",
+            "magistuarmoryaddon:steel_scimitar",
+            "simplyswords:iron_spear"
           ],
           "shields": [
-            "magistuarmory:iron_ellipticalshield",
-            "magistuarmory:steel_ellipticalshield"
+            "magistuarmory:iron_roundshield",
+            "magistuarmory:steel_roundshield"
           ],
           "armor_sets": [
             {
-              "chest": "magistuarmoryaddon:dark_gothic_chestplate",
-              "feet": "magistuarmoryaddon:dark_gothic_boots",
-              "legs": "magistuarmoryaddon:dark_gothic_leggings",
-              "head": "magistuarmoryaddon:dark_gothic_helmet"
+              "head": "cataclysm_spellbooks:pharaoh_helmet",
+              "chest": "cataclysm_spellbooks:pharaoh_chestplate",
+              "legs": "cataclysm_spellbooks:pharaoh_leggings",
+              "feet": "magistuarmory:chainmail_boots"
+            }
+          ]
+        }
+      },
+      "mage": {
+        "race": "citizen",
+        "skin_set": "citizen/knight",
+        "role": "guard",
+        "arms": {
+          "weapons": [
+            "simplyswords:iron_longsword",
+            "almirisweapons:iron_halberd"
+          ],
+          "shields": [
+            "magistuarmory:iron_kiteshield",
+            "magistuarmory:steel_kiteshield"
+          ],
+          "armor_sets": [
+            {
+              "chest": "irons_spellbooks:archevoker_chestplate",
+              "feet": "irons_spellbooks:archevoker_boots",
+              "legs": "irons_spellbooks:archevoker_leggings",
+              "head": "irons_spellbooks:archevoker_helmet"
+            }
+          ]
+        }
+      },
+      "cog": {
+        "race": "citizen",
+        "skin_set": "citizen/knight",
+        "role": "guard",
+        "arms": {
+          "weapons": [
+            "simplyswords:iron_spear",
+            "antiquelegacy:iron_antique_spear",
+            "magistuarmoryaddon:steel_short_spear",
+            "almirisweapons:iron_halberd",
+            "simplyswords:iron_longsword"
+          ],
+          "shields": [
+            "magistuarmory:iron_heatershield",
+            "magistuarmory:steel_heatershield"
+          ],
+          "armor_sets": [
+            {
+              "chest": "immersive_armors:steampunk_chestplate",
+              "feet": "immersive_armors:steampunk_boots",
+              "legs": "immersive_armors:steampunk_leggings",
+              "head": "immersive_armors:steampunk_helmet"
+            }
+          ]
+        }
+      },
+      "imperial": {
+        "race": "citizen",
+        "skin_set": "citizen/knight",
+        "role": "guard",
+        "arms": {
+          "weapons": [
+            "antiquelegacy:iron_triarii_spear",
+            "antiquelegacy:iron_antique_spear",
+            "magistuarmory:iron_shortsword"
+          ],
+          "shields": [
+            "magistuarmory:iron_roundshield",
+            "magistuarmory:steel_roundshield",
+            "magistuarmory:iron_kiteshield",
+            "magistuarmory:steel_kiteshield"
+          ],
+          "armor_sets": [
+            {
+              "head": "medieval_craft:centurion_armor_helmet",
+              "chest": "medieval_craft:centurion_armor_chestplate",
+              "legs": "medieval_craft:centurion_armor_leggings",
+              "feet": "medieval_craft:centurion_armor_boots"
+            }
+          ]
+        }
+      },
+      "jungle": {
+        "race": "citizen",
+        "skin_set": "citizen/knight",
+        "role": "guard",
+        "arms": {
+          "weapons": [
+            "simplyswords:iron_spear",
+            "antiquelegacy:iron_antique_spear",
+            "magistuarmoryaddon:steel_short_spear",
+            "almirisweapons:iron_halberd"
+          ],
+          "shields": [
+            "magistuarmory:iron_roundshield",
+            "magistuarmory:steel_roundshield"
+          ],
+          "armor_sets": [
+            {
+              "chest": "magistuarmoryaddon:gallowglass_chestplate",
+              "feet": "magistuarmoryaddon:gallowglass_boots",
+              "legs": "magistuarmoryaddon:gallowglass_leggings",
+              "head": "magistuarmory:rustedkettlehat"
             },
             {
-              "chest": "fantasy_armor:dark_cover_chestplate",
-              "feet": "fantasy_armor:dark_cover_boots",
-              "legs": "fantasy_armor:dark_cover_leggings",
-              "head": "fantasy_armor:dark_cover_helmet"
+              "chest": "magistuarmoryaddon:heavy_brigandine_chestplate",
+              "feet": "magistuarmoryaddon:heavy_brigandine_boots",
+              "legs": "magistuarmoryaddon:heavy_brigandine_leggings",
+              "head": "magistuarmoryaddon:late_kettlehat"
             },
             {
-              "chest": "fantasy_armor:fog_guard_chestplate",
-              "feet": "fantasy_armor:fog_guard_boots",
-              "legs": "fantasy_armor:fog_guard_leggings",
-              "head": "fantasy_armor:fog_guard_helmet"
+              "chest": "magistuarmory:rustedchainmail_chestplate",
+              "feet": "magistuarmory:rustedchainmail_boots",
+              "legs": "magistuarmory:rustedchainmail_leggings",
+              "head": "magistuarmory:rustedchainmail_helmet"
+            }
+          ]
+        }
+      },
+      "dwarf": {
+        "race": "emberkin",
+        "skin_set": "emberkin/knight",
+        "role": "guard",
+        "arms": {
+          "weapons": [
+            "darkagesarmory:steel_migration_era_axe",
+            "almirisweapons:iron_halberd"
+          ],
+          "shields": [
+            "magistuarmory:iron_roundshield",
+            "magistuarmory:steel_roundshield",
+            "magistuarmory:iron_heatershield",
+            "magistuarmory:steel_heatershield"
+          ],
+          "armor_sets": [
+            {
+              "chest": "fantasy_armor:old_knight_chestplate",
+              "feet": "fantasy_armor:old_knight_boots",
+              "legs": "fantasy_armor:old_knight_leggings",
+              "head": "fantasy_armor:old_knight_helmet"
+            }
+          ]
+        }
+      },
+      "nordic": {
+        "race": "frostborne",
+        "skin_set": "frostborne/knight",
+        "role": "guard",
+        "arms": {
+          "weapons": [
+            "darkagesarmory:steel_harnham_spear",
+            "darkagesarmory:steel_kingston_spear",
+            "darkagesarmory:steel_viking_sword"
+          ],
+          "shields": [
+            "magistuarmory:iron_roundshield",
+            "magistuarmory:steel_roundshield"
+          ],
+          "armor_sets": [
+            {
+              "head": "darkagesarmory:vendel_helmet",
+              "chest": "darkagesarmory:byrnie_chestplate",
+              "legs": "magistuarmory:chainmail_leggings",
+              "feet": "magistuarmory:chainmail_boots"
+            },
+            {
+              "head": "darkagesarmory:gjermundbu_helmet",
+              "chest": "darkagesarmory:rich_byrnie_chestplate",
+              "legs": "magistuarmory:chainmail_leggings",
+              "feet": "magistuarmory:chainmail_boots"
+            }
+          ]
+        }
+      },
+      "egypt": {
+        "race": "nasiri",
+        "skin_set": "nasiri/knight",
+        "role": "guard",
+        "arms": {
+          "weapons": [
+            "simplyswords:iron_spear",
+            "antiquelegacy:iron_antique_spear",
+            "magistuarmoryaddon:steel_short_spear",
+            "almirisweapons:iron_halberd",
+            "simplyswords:iron_longsword"
+          ],
+          "shields": [
+            "magistuarmory:iron_heatershield",
+            "magistuarmory:steel_heatershield",
+            "magistuarmory:iron_kiteshield",
+            "magistuarmory:steel_kiteshield"
+          ],
+          "armor_sets": [
+            {
+              "chest": "magistuarmory:knight_chestplate",
+              "feet": "magistuarmory:knight_boots",
+              "legs": "magistuarmory:knight_leggings",
+              "head": "epicknights_open_helms:open_armet_helmet"
+            },
+            {
+              "chest": "magistuarmory:xivcenturyknight_chestplate",
+              "feet": "magistuarmory:xivcenturyknight_boots",
+              "legs": "magistuarmory:xivcenturyknight_leggings",
+              "head": "magistuarmory:bascinet"
+            },
+            {
+              "chest": "magistuarmoryaddon:fully_gilded_knight_chestplate",
+              "feet": "magistuarmoryaddon:fully_gilded_knight_boots",
+              "legs": "magistuarmoryaddon:fully_gilded_knight_leggings",
+              "head": "epicknights_open_helms:open_fully_glided_armet_helmet"
+            },
+            {
+              "chest": "magistuarmory:maximilian_chestplate",
+              "feet": "magistuarmory:maximilian_boots",
+              "legs": "magistuarmory:maximilian_leggings",
+              "head": "magistuarmory:maximilian_helmet"
             }
           ]
         }
@@ -15459,50 +15778,6 @@
           ]
         }
       },
-      "mage": {
-        "race": "citizen",
-        "skin_set": "citizen/knight",
-        "role": "guard",
-        "arms": {
-          "weapons": [
-            "simplyswords:iron_longsword",
-            "almirisweapons:iron_halberd"
-          ],
-          "shields": [
-            "magistuarmory:iron_kiteshield",
-            "magistuarmory:steel_kiteshield"
-          ],
-          "armor_sets": [
-            {
-              "chest": "irons_spellbooks:archevoker_chestplate",
-              "feet": "irons_spellbooks:archevoker_boots",
-              "legs": "irons_spellbooks:archevoker_leggings",
-              "head": "irons_spellbooks:archevoker_helmet"
-            }
-          ]
-        }
-      },
-      "sect": {
-        "race": "citizen",
-        "skin_set": "citizen/sazane/knight",
-        "role": "guard",
-        "arms": {
-          "weapons": [
-            "chineseweapons:iron_sky_piercing_halberd",
-            "simplyswords:iron_spear",
-            "magistuarmory:iron_shortsword"
-          ],
-          "shields": [],
-          "armor_sets": [
-            {
-              "chest": "samurai_dynasty:steel_samurai_chestplate",
-              "feet": "samurai_dynasty:steel_samurai_boots",
-              "legs": "samurai_dynasty:steel_samurai_leggings",
-              "head": "samurai_dynasty:steel_samurai_helmet"
-            }
-          ]
-        }
-      },
       "orc": {
         "race": "grokh",
         "skin_set": "grokh",
@@ -15547,88 +15822,18 @@
           ]
         }
       },
-      "sazane": {
-        "race": "citizen",
-        "skin_set": "citizen/sazane/knight",
+      "dusk": {
+        "race": "duskborn",
+        "skin_set": "duskborn/knight",
         "role": "guard",
         "arms": {
           "weapons": [
-            "chineseweapons:iron_sky_piercing_halberd",
-            "simplyswords:iron_spear",
-            "magistuarmory:iron_shortsword"
-          ],
-          "shields": [],
-          "armor_sets": [
-            {
-              "chest": "samurai_dynasty:steel_samurai_chestplate",
-              "feet": "samurai_dynasty:steel_samurai_boots",
-              "legs": "samurai_dynasty:steel_samurai_leggings",
-              "head": "samurai_dynasty:steel_samurai_helmet"
-            }
-          ]
-        }
-      },
-      "nasiri": {
-        "race": "nasiri",
-        "skin_set": "nasiri/knight",
-        "role": "guard",
-        "arms": {
-          "weapons": [
-            "hamzabus_ottoman_mod:kilij",
-            "hamzabus_ottoman_mod:yatagan",
-            "knightsheraldry:scimitar",
-            "magistuarmoryaddon:steel_scimitar",
-            "simplyswords:iron_spear"
-          ],
-          "shields": [
-            "magistuarmory:iron_roundshield",
-            "magistuarmory:steel_roundshield"
-          ],
-          "armor_sets": [
-            {
-              "head": "cataclysm_spellbooks:pharaoh_helmet",
-              "chest": "cataclysm_spellbooks:pharaoh_chestplate",
-              "legs": "cataclysm_spellbooks:pharaoh_leggings",
-              "feet": "magistuarmory:chainmail_boots"
-            }
-          ]
-        }
-      },
-      "dwarf": {
-        "race": "emberkin",
-        "skin_set": "emberkin/knight",
-        "role": "guard",
-        "arms": {
-          "weapons": [
-            "darkagesarmory:steel_migration_era_axe",
-            "almirisweapons:iron_halberd"
-          ],
-          "shields": [
-            "magistuarmory:iron_roundshield",
-            "magistuarmory:steel_roundshield",
-            "magistuarmory:iron_heatershield",
-            "magistuarmory:steel_heatershield"
-          ],
-          "armor_sets": [
-            {
-              "chest": "fantasy_armor:old_knight_chestplate",
-              "feet": "fantasy_armor:old_knight_boots",
-              "legs": "fantasy_armor:old_knight_leggings",
-              "head": "fantasy_armor:old_knight_helmet"
-            }
-          ]
-        }
-      },
-      "elf": {
-        "race": "sylvani",
-        "skin_set": "sylvani/knight",
-        "role": "guard",
-        "arms": {
-          "weapons": [
+            "darkestsouls:crystalian_chakram",
+            "darkestsouls:crystalian_small_chakram",
+            "wom:emerald_chakra",
             "simplyswords:iron_rapier",
             "refm:iron_rapier",
-            "magistuarmoryaddon:steel_rapier",
-            "simplyswords:iron_spear"
+            "magistuarmoryaddon:steel_rapier"
           ],
           "shields": [
             "magistuarmory:iron_ellipticalshield",
@@ -15636,144 +15841,45 @@
           ],
           "armor_sets": [
             {
-              "chest": "fantasy_armor:wind_worshipper_chestplate",
-              "feet": "fantasy_armor:wind_worshipper_boots",
-              "legs": "fantasy_armor:wind_worshipper_leggings",
-              "head": "fantasy_armor:wind_worshipper_helmet"
+              "chest": "magistuarmoryaddon:dark_gothic_chestplate",
+              "feet": "magistuarmoryaddon:dark_gothic_boots",
+              "legs": "magistuarmoryaddon:dark_gothic_leggings",
+              "head": "magistuarmoryaddon:dark_gothic_helmet"
+            },
+            {
+              "chest": "fantasy_armor:dark_cover_chestplate",
+              "feet": "fantasy_armor:dark_cover_boots",
+              "legs": "fantasy_armor:dark_cover_leggings",
+              "head": "fantasy_armor:dark_cover_helmet"
+            },
+            {
+              "chest": "fantasy_armor:fog_guard_chestplate",
+              "feet": "fantasy_armor:fog_guard_boots",
+              "legs": "fantasy_armor:fog_guard_leggings",
+              "head": "fantasy_armor:fog_guard_helmet"
             }
           ]
         }
       },
-      "sovereign": {
-        "race": "citizen",
-        "skin_set": "citizen/knight",
+      "holy": {
+        "race": "divinity",
+        "skin_set": "divinity/knight",
         "role": "guard",
         "arms": {
           "weapons": [
-            "simplyswords:iron_spear",
-            "antiquelegacy:iron_antique_spear",
-            "magistuarmoryaddon:steel_short_spear",
-            "almirisweapons:iron_halberd",
-            "simplyswords:iron_longsword"
+            "simplyswords:iron_longsword",
+            "almirisweapons:iron_halberd"
           ],
           "shields": [
-            "magistuarmory:iron_heatershield",
-            "magistuarmory:steel_heatershield",
             "magistuarmory:iron_kiteshield",
             "magistuarmory:steel_kiteshield"
           ],
           "armor_sets": [
             {
-              "chest": "magistuarmory:knight_chestplate",
-              "feet": "magistuarmory:knight_boots",
-              "legs": "magistuarmory:knight_leggings",
-              "head": "epicknights_open_helms:open_armet_helmet"
-            },
-            {
-              "chest": "magistuarmory:xivcenturyknight_chestplate",
-              "feet": "magistuarmory:xivcenturyknight_boots",
-              "legs": "magistuarmory:xivcenturyknight_leggings",
-              "head": "magistuarmory:bascinet"
-            },
-            {
-              "chest": "magistuarmoryaddon:fully_gilded_knight_chestplate",
-              "feet": "magistuarmoryaddon:fully_gilded_knight_boots",
-              "legs": "magistuarmoryaddon:fully_gilded_knight_leggings",
-              "head": "epicknights_open_helms:open_fully_glided_armet_helmet"
-            },
-            {
-              "chest": "magistuarmory:maximilian_chestplate",
-              "feet": "magistuarmory:maximilian_boots",
-              "legs": "magistuarmory:maximilian_leggings",
-              "head": "magistuarmory:maximilian_helmet"
-            }
-          ]
-        }
-      },
-      "nordic": {
-        "race": "frostborne",
-        "skin_set": "frostborne/knight",
-        "role": "guard",
-        "arms": {
-          "weapons": [
-            "darkagesarmory:steel_harnham_spear",
-            "darkagesarmory:steel_kingston_spear",
-            "darkagesarmory:steel_viking_sword"
-          ],
-          "shields": [
-            "magistuarmory:iron_roundshield",
-            "magistuarmory:steel_roundshield"
-          ],
-          "armor_sets": [
-            {
-              "head": "darkagesarmory:vendel_helmet",
-              "chest": "darkagesarmory:byrnie_chestplate",
-              "legs": "magistuarmory:chainmail_leggings",
-              "feet": "magistuarmory:chainmail_boots"
-            },
-            {
-              "head": "darkagesarmory:gjermundbu_helmet",
-              "chest": "darkagesarmory:rich_byrnie_chestplate",
-              "legs": "magistuarmory:chainmail_leggings",
-              "feet": "magistuarmory:chainmail_boots"
-            }
-          ]
-        }
-      },
-      "imperial": {
-        "race": "citizen",
-        "skin_set": "citizen/knight",
-        "role": "guard",
-        "arms": {
-          "weapons": [
-            "antiquelegacy:iron_triarii_spear",
-            "antiquelegacy:iron_antique_spear",
-            "magistuarmory:iron_shortsword"
-          ],
-          "shields": [
-            "magistuarmory:iron_roundshield",
-            "magistuarmory:steel_roundshield",
-            "magistuarmory:iron_kiteshield",
-            "magistuarmory:steel_kiteshield"
-          ],
-          "armor_sets": [
-            {
-              "head": "medieval_craft:centurion_armor_helmet",
-              "chest": "medieval_craft:centurion_armor_chestplate",
-              "legs": "medieval_craft:centurion_armor_leggings",
-              "feet": "medieval_craft:centurion_armor_boots"
-            }
-          ]
-        }
-      },
-      "kalder": {
-        "race": "frostborne",
-        "skin_set": "frostborne/knight",
-        "role": "guard",
-        "arms": {
-          "weapons": [
-            "darkagesarmory:steel_viking_sword",
-            "darkagesarmory:steel_harnham_spear",
-            "darkagesarmory:steel_kingston_spear"
-          ],
-          "shields": [
-            "magistuarmory:iron_roundshield",
-            "magistuarmory:steel_roundshield",
-            "magistuarmory:iron_heatershield",
-            "magistuarmory:steel_heatershield"
-          ],
-          "armor_sets": [
-            {
-              "head": "iceandfire:armor_silver_metal_helmet",
-              "chest": "iceandfire:armor_silver_metal_chestplate",
-              "legs": "iceandfire:armor_silver_metal_leggings",
-              "feet": "iceandfire:armor_silver_metal_boots"
-            },
-            {
-              "chest": "mythsandlegends:winter_stalker_chestplate",
-              "feet": "mythsandlegends:winter_stalker_boots",
-              "legs": "mythsandlegends:winter_stalker_leggings",
-              "head": "mythsandlegends:winter_stalker_helmet"
+              "chest": "fantasy_armor:hero_chestplate",
+              "feet": "fantasy_armor:hero_boots",
+              "legs": "fantasy_armor:hero_leggings",
+              "head": "fantasy_armor:hero_helmet"
             }
           ]
         }
@@ -15824,46 +15930,62 @@
           ]
         }
       },
-      "jungle": {
+      "sazane": {
         "race": "citizen",
-        "skin_set": "citizen/knight",
+        "skin_set": "citizen/sazane/knight",
         "role": "guard",
         "arms": {
           "weapons": [
+            "chineseweapons:iron_sky_piercing_halberd",
             "simplyswords:iron_spear",
-            "antiquelegacy:iron_antique_spear",
-            "magistuarmoryaddon:steel_short_spear",
-            "almirisweapons:iron_halberd"
+            "magistuarmory:iron_shortsword"
           ],
-          "shields": [
-            "magistuarmory:iron_roundshield",
-            "magistuarmory:steel_roundshield"
-          ],
+          "shields": [],
           "armor_sets": [
             {
-              "chest": "magistuarmoryaddon:gallowglass_chestplate",
-              "feet": "magistuarmoryaddon:gallowglass_boots",
-              "legs": "magistuarmoryaddon:gallowglass_leggings",
-              "head": "magistuarmory:rustedkettlehat"
-            },
-            {
-              "chest": "magistuarmoryaddon:heavy_brigandine_chestplate",
-              "feet": "magistuarmoryaddon:heavy_brigandine_boots",
-              "legs": "magistuarmoryaddon:heavy_brigandine_leggings",
-              "head": "magistuarmoryaddon:late_kettlehat"
-            },
-            {
-              "chest": "magistuarmory:rustedchainmail_chestplate",
-              "feet": "magistuarmory:rustedchainmail_boots",
-              "legs": "magistuarmory:rustedchainmail_leggings",
-              "head": "magistuarmory:rustedchainmail_helmet"
+              "chest": "samurai_dynasty:steel_samurai_chestplate",
+              "feet": "samurai_dynasty:steel_samurai_boots",
+              "legs": "samurai_dynasty:steel_samurai_leggings",
+              "head": "samurai_dynasty:steel_samurai_helmet"
             }
           ]
         }
       },
-      "green": {
-        "race": "nimtouched",
-        "skin_set": "nimtouched/knight",
+      "kalder": {
+        "race": "frostborne",
+        "skin_set": "frostborne/knight",
+        "role": "guard",
+        "arms": {
+          "weapons": [
+            "darkagesarmory:steel_viking_sword",
+            "darkagesarmory:steel_harnham_spear",
+            "darkagesarmory:steel_kingston_spear"
+          ],
+          "shields": [
+            "magistuarmory:iron_roundshield",
+            "magistuarmory:steel_roundshield",
+            "magistuarmory:iron_heatershield",
+            "magistuarmory:steel_heatershield"
+          ],
+          "armor_sets": [
+            {
+              "head": "iceandfire:armor_silver_metal_helmet",
+              "chest": "iceandfire:armor_silver_metal_chestplate",
+              "legs": "iceandfire:armor_silver_metal_leggings",
+              "feet": "iceandfire:armor_silver_metal_boots"
+            },
+            {
+              "chest": "mythsandlegends:winter_stalker_chestplate",
+              "feet": "mythsandlegends:winter_stalker_boots",
+              "legs": "mythsandlegends:winter_stalker_leggings",
+              "head": "mythsandlegends:winter_stalker_helmet"
+            }
+          ]
+        }
+      },
+      "sovereign": {
+        "race": "citizen",
+        "skin_set": "citizen/knight",
         "role": "guard",
         "arms": {
           "weapons": [
@@ -15907,58 +16029,55 @@
           ]
         }
       },
-      "cog": {
+      "sect": {
         "race": "citizen",
-        "skin_set": "citizen/knight",
+        "skin_set": "citizen/sazane/knight",
         "role": "guard",
         "arms": {
           "weapons": [
+            "chineseweapons:iron_sky_piercing_halberd",
             "simplyswords:iron_spear",
-            "antiquelegacy:iron_antique_spear",
-            "magistuarmoryaddon:steel_short_spear",
-            "almirisweapons:iron_halberd",
-            "simplyswords:iron_longsword"
+            "magistuarmory:iron_shortsword"
           ],
-          "shields": [
-            "magistuarmory:iron_heatershield",
-            "magistuarmory:steel_heatershield"
-          ],
+          "shields": [],
           "armor_sets": [
             {
-              "chest": "immersive_armors:steampunk_chestplate",
-              "feet": "immersive_armors:steampunk_boots",
-              "legs": "immersive_armors:steampunk_leggings",
-              "head": "immersive_armors:steampunk_helmet"
+              "chest": "samurai_dynasty:steel_samurai_chestplate",
+              "feet": "samurai_dynasty:steel_samurai_boots",
+              "legs": "samurai_dynasty:steel_samurai_leggings",
+              "head": "samurai_dynasty:steel_samurai_helmet"
             }
           ]
         }
       },
-      "holy": {
-        "race": "divinity",
-        "skin_set": "divinity/knight",
+      "elf": {
+        "race": "sylvani",
+        "skin_set": "sylvani/knight",
         "role": "guard",
         "arms": {
           "weapons": [
-            "simplyswords:iron_longsword",
-            "almirisweapons:iron_halberd"
+            "simplyswords:iron_rapier",
+            "refm:iron_rapier",
+            "magistuarmoryaddon:steel_rapier",
+            "simplyswords:iron_spear"
           ],
           "shields": [
-            "magistuarmory:iron_kiteshield",
-            "magistuarmory:steel_kiteshield"
+            "magistuarmory:iron_ellipticalshield",
+            "magistuarmory:steel_ellipticalshield"
           ],
           "armor_sets": [
             {
-              "chest": "fantasy_armor:hero_chestplate",
-              "feet": "fantasy_armor:hero_boots",
-              "legs": "fantasy_armor:hero_leggings",
-              "head": "fantasy_armor:hero_helmet"
+              "chest": "fantasy_armor:wind_worshipper_chestplate",
+              "feet": "fantasy_armor:wind_worshipper_boots",
+              "legs": "fantasy_armor:wind_worshipper_leggings",
+              "head": "fantasy_armor:wind_worshipper_helmet"
             }
           ]
         }
       },
-      "egypt": {
-        "race": "nasiri",
-        "skin_set": "nasiri/knight",
+      "green": {
+        "race": "nimtouched",
+        "skin_set": "nimtouched/knight",
         "role": "guard",
         "arms": {
           "weapons": [
@@ -16380,6 +16499,29 @@
       "lanqiye#race": "citizen",
       "lanqiye#skin_set": "citizen/sazane/leader",
       "lanqiye#model": "humanoid",
+      "gu_hanxue": "quelos_nira",
+      "gu_hanxue#race": "citizen",
+      "gu_hanxue#skin_set": "citizen/sazane/leader",
+      "gu_hanxue#model": "humanoid",
+      "mother_lian": "the_dwarven_village",
+      "mother_lian#race": "citizen",
+      "mother_lian#skin_set": "citizen/sazane/leader",
+      "mother_lian#model": "humanoid",
+      "yun_qingtian": "the_colosseum_of_rome",
+      "yun_qingtian#race": "citizen",
+      "yun_qingtian#skin_set": "citizen/sazane/leader",
+      "yun_qingtian#model": "humanoid",
+      "edric": "arch_village",
+      "edric#race": "citizen",
+      "edric#skin_set": "citizen/knight",
+      "edric#model": "humanoid",
+      "hrothgar": "the_hill_hold",
+      "hrothgar#race": "citizen",
+      "hrothgar#skin_set": "reaver/leader",
+      "hrothgar#model": "humanoid",
+      "gu_hanxue#at": "-7268,266,-4772",
+      "mother_lian#at": "-884,96,1516",
+      "yun_qingtian#at": "-164,408,2476",
       "sebastian#place": "the_vigil",
       "ysolde#place": "the_vigil"
     },

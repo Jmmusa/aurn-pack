@@ -2,7 +2,7 @@
  "schema": 1,
  "name": "AURN",
  "title": "The Sundered Reach of Aurn",
- "version": "2026.12.02-questfix",
+ "version": "2026.12.06-release",
  "minecraft": "1.21.1",
  "loader": {
   "type": "neoforge",
@@ -42,9 +42,14 @@
  ],
  "bundles": {
   "_bundles/config.bin.gz": {
-   "sha1": "d966848862bc2897210c7c6f57e84e84ea5e6c21",
-   "size": 1738206,
-   "files": 1477
+   "sha1": "f9e5f2fde10db9cce0af9534bcd652bff8e68333",
+   "size": 1764311,
+   "files": 1481
+  },
+  "_bundles/mods.bin.gz": {
+   "sha1": "1ba86126b9332aef74ec33501924007f04c8f061",
+   "size": 2730994,
+   "files": 10
   },
   "_bundles/resourcepacks_AURN_Monarch_Arsenal.bin.gz": {
    "sha1": "e4a470ed9c0b66e994256b48f53eb44227bd3e04",
@@ -481,8 +486,8 @@
   },
   {
    "path": "config/alexsmobs/crocodile_spawns.json",
-   "sha1": "345de0c6d056d843e4cef87763c88ab32e150002",
-   "size": 999,
+   "sha1": "867215c01b0dcfaa2077570f6896ce247109497f",
+   "size": 743,
    "mode": "config",
    "hosted": true,
    "bundle": "_bundles/config.bin.gz"
@@ -3984,6 +3989,14 @@
    "bundle": "_bundles/config.bin.gz"
   },
   {
+   "path": "config/aurnfolk-chatter.json",
+   "sha1": "dba150ba336abfbc195e155a1bc40f6e6d7d4064",
+   "size": 14076,
+   "mode": "config",
+   "hosted": true,
+   "bundle": "_bundles/config.bin.gz"
+  },
+  {
    "path": "config/aurnfolk-colonies.json.off_for_testworld",
    "sha1": "78d3642c2e29897f9d21f864c677b0868a578f1e",
    "size": 850219,
@@ -4009,8 +4022,8 @@
   },
   {
    "path": "config/aurnfolk-quests.json",
-   "sha1": "be34ae8945fe51671208919050e409dda60ba910",
-   "size": 494652,
+   "sha1": "4889cb0c2185b5d4f1d2195abc3bba40f810de41",
+   "size": 544302,
    "mode": "config",
    "hosted": true,
    "bundle": "_bundles/config.bin.gz"
@@ -4025,11 +4038,18 @@
   },
   {
    "path": "config/aurnfolk-spawns.json",
-   "sha1": "03df20d3d6752e1e883cc534e0457caa92c83a0f",
-   "size": 439056,
+   "sha1": "98cf30c16feae212d8826da9ad00ea5fa2de3e1b",
+   "size": 442918,
    "mode": "config",
    "hosted": true,
    "bundle": "_bundles/config.bin.gz"
+  },
+  {
+   "path": "config/aurnroute/plan.json",
+   "sha1": "beeaa33bb6933e026188da3f4368fccc5a2941bf",
+   "size": 7449461,
+   "mode": "config",
+   "hosted": true
   },
   {
    "path": "config/axiom/axiom.json",
@@ -7216,6 +7236,37 @@
    "bundle": "_bundles/config.bin.gz"
   },
   {
+   "path": "config/fancymenu/assets/aurn_title_bg.png",
+   "sha1": "f7e8b0cb1426c35322f89e205214ac702c8c89e2",
+   "size": 3215461,
+   "mode": "config",
+   "hosted": true
+  },
+  {
+   "path": "config/fancymenu/customizablemenus.txt",
+   "sha1": "e6ffb2badf3910d3152b706e0e369cc6f3a84c42",
+   "size": 76,
+   "mode": "config",
+   "hosted": true,
+   "bundle": "_bundles/config.bin.gz"
+  },
+  {
+   "path": "config/fancymenu/customization/aurn_title_screen.txt",
+   "sha1": "48cafb7bd57959e120c80ad674bb206b358b3841",
+   "size": 743,
+   "mode": "config",
+   "hosted": true,
+   "bundle": "_bundles/config.bin.gz"
+  },
+  {
+   "path": "config/fancymenu/options.txt",
+   "sha1": "4fc76711934a6ba6cfe91ed0d8a0d7fdb07b1d60",
+   "size": 105,
+   "mode": "config",
+   "hosted": true,
+   "bundle": "_bundles/config.bin.gz"
+  },
+  {
    "path": "config/fantasy_armor-armor_attributes.toml",
    "sha1": "f644463072ee8f6a228eea214813253203ce23eb",
    "size": 93416,
@@ -8905,8 +8956,8 @@
   },
   {
    "path": "config/openloader/packs/AurnOrigins.zip",
-   "sha1": "7ac87fc9134a2274eb15f63a9053274279e34a69",
-   "size": 73898,
+   "sha1": "3b7c213b5d12dccdf4b389cab83e12ac10deec3b",
+   "size": 86541,
    "mode": "config",
    "hosted": true,
    "bundle": "_bundles/config.bin.gz"
@@ -9528,8 +9579,8 @@
   },
   {
    "path": "config/sereneseasons/seasons.toml",
-   "sha1": "df1806078025ad5e1fa733a963f71aea24221b43",
-   "size": 21059,
+   "sha1": "56b4402fefda8f361c74085c3f1ab5522e589cb0",
+   "size": 20701,
    "mode": "config",
    "hosted": true,
    "bundle": "_bundles/config.bin.gz"
@@ -12703,8 +12754,8 @@
   },
   {
    "path": "mods/aurnfolk-1.0.0.jar",
-   "sha1": "111ea8b5fc0c2624f29ae4ad5c3eb867fb76e0af",
-   "size": 3529021,
+   "sha1": "50e4a9e82935ddca14d15d91842fe91786d8a57e",
+   "size": 3787646,
    "mode": "sync",
    "hosted": true
   },
@@ -12713,35 +12764,64 @@
    "sha1": "e0d3e50665045d1fb33b5ac1185f125499a51485",
    "size": 4005,
    "mode": "sync",
-   "hosted": true
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
+  },
+  {
+   "path": "mods/aurnmusic-1.0.0.jar",
+   "sha1": "65a1a73df7334b64f8672b46cf781b0b20590557",
+   "size": 9289,
+   "mode": "sync",
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
   },
   {
    "path": "mods/aurnplan-0.1.0.jar",
-   "sha1": "83da30e9ad7de8672cb94c95c1b665284bd364f8",
-   "size": 97279,
+   "sha1": "16d040f3d99dae35d538dc23b8a76997f61aebef",
+   "size": 105545,
    "mode": "sync",
-   "hosted": true
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
+  },
+  {
+   "path": "mods/aurnroute-1.0.0.jar",
+   "sha1": "927dd54fd8c2d53109f3df6a79609d64622b5fbd",
+   "size": 181081,
+   "mode": "sync",
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
   },
   {
    "path": "mods/aurnskills-0.1.0.jar",
-   "sha1": "f42381a02fecd1cf9758a2dcf06881eea49566a8",
-   "size": 263504,
+   "sha1": "ad55d26d98dd6de528e8a7a0d653e0a498622d4a",
+   "size": 701337,
    "mode": "sync",
-   "hosted": true
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
   },
   {
    "path": "mods/aurntips-1.0.0.jar",
-   "sha1": "dea1199e06d8a209c0a1c14b0908d5e45b5780e0",
-   "size": 277082,
+   "sha1": "46acaea21925eb96baec803a5d2e4d3730c52198",
+   "size": 313663,
    "mode": "sync",
-   "hosted": true
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
+  },
+  {
+   "path": "mods/aurnwild-0.1.0.jar",
+   "sha1": "2fe70fccae4ee8d81e5c687b9c3219aabfe304dd",
+   "size": 155904,
+   "mode": "sync",
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
   },
   {
    "path": "mods/autonomouscolonies-0.4.3.jar",
    "sha1": "cb44166aa7974566189e0fadde3fe591c6cda370",
    "size": 334510,
    "mode": "sync",
-   "hosted": true
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
   },
   {
    "path": "mods/azurelib-neo-1.21.1-3.1.11.jar",
@@ -13280,7 +13360,8 @@
    "sha1": "870adedb6bef80fcea4471e2a78bfaedd7b73cb9",
    "size": 997056,
    "mode": "sync",
-   "hosted": true
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
   },
   {
    "path": "mods/elytraslot-neoforge-9.0.2+1.21.1.jar",
@@ -13435,6 +13516,13 @@
    "size": 153794,
    "mode": "sync",
    "url": "https://cdn.modrinth.com/data/2JAUNCL4/versions/ZTfOTZtM/fallingleaves-1.21.1-2.6.0.jar"
+  },
+  {
+   "path": "mods/fancymenu_neoforge_3.11.0_MC_1.21.1.jar",
+   "sha1": "b03946fa6cf74b3245a16c5b90f4358e3333059f",
+   "size": 37849270,
+   "mode": "sync",
+   "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/gooTwZ0B/fancymenu_neoforge_3.11.0_MC_1.21.1.jar"
   },
   {
    "path": "mods/fantasy-weapons-1.0-1.21.1-neoforge.jar",
@@ -13640,6 +13728,13 @@
    "url": "https://cdn.modrinth.com/data/eE2Db4YU/versions/B2YtQYCh/immersive_armors-1.7.6%2B1.21.1-neoforge.jar"
   },
   {
+   "path": "mods/immersive_melodies-neoforge-0.8.6+1.21.1.jar",
+   "sha1": "96d18828fa90ee94d7befcd688d496dc3662896f",
+   "size": 5573555,
+   "mode": "sync",
+   "url": "https://cdn.modrinth.com/data/TaSmHw8V/versions/crGElCJr/immersive_melodies-neoforge-0.8.6%2B1.21.1.jar"
+  },
+  {
    "path": "mods/integrated_simply_swords-1.4.0+1.21.1-neoforge.jar",
    "sha1": "f4b09f790774ebe230516105826e6324ad5a0f98",
    "size": 2261703,
@@ -13722,6 +13817,13 @@
    "size": 2294686,
    "mode": "sync",
    "url": "https://cdn.modrinth.com/data/wpvpnWUB/versions/kiWYX0Sf/knightsheraldry-neoforge-1.21.1-1.2.0.jar"
+  },
+  {
+   "path": "mods/konkrete_neoforge_1.9.9_MC_1.21.jar",
+   "sha1": "97771eb287d5ac7fe667d1df9493d5e54c8ca1fa",
+   "size": 618842,
+   "mode": "sync",
+   "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/stJDU839/konkrete_neoforge_1.9.9_MC_1.21.jar"
   },
   {
    "path": "mods/kotlinforforge-5.12.0-all.jar",
@@ -13974,6 +14076,13 @@
    "size": 214623,
    "mode": "sync",
    "url": "https://cdn.modrinth.com/data/sc9lpPiU/versions/kZ7HAN7p/medieval_buildings-1.21.1-1.1.1-neoforge.jar"
+  },
+  {
+   "path": "mods/melody_neoforge_1.0.10_MC_1.21.jar",
+   "sha1": "e83052a92c4ca0016bcfe7f0207273983dc84698",
+   "size": 36096,
+   "mode": "sync",
+   "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/efcdRVZP/melody_neoforge_1.0.10_MC_1.21.jar"
   },
   {
    "path": "mods/minecolonies-1.1.1420-1.21.1-snapshot.jar",
@@ -14407,7 +14516,8 @@
    "sha1": "8e069d38628c3f2504c431e7962adc9b47e42d21",
    "size": 350360,
    "mode": "sync",
-   "hosted": true
+   "hosted": true,
+   "bundle": "_bundles/mods.bin.gz"
   },
   {
    "path": "mods/t_and_t-fabric-neoforge-1.13.11.jar",
@@ -14611,6 +14721,13 @@
    "size": 1118651,
    "mode": "sync",
    "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/7TVdVtxF/yet_another_config_lib_v3-3.8.2%2B1.21.1-neoforge.jar"
+  },
+  {
+   "path": "mods/yujiancraft-neoforge-1.21.1-0.17.2.jar",
+   "sha1": "7794c60f7c6fc6c23ff775f94b7615d80b930a1a",
+   "size": 18348387,
+   "mode": "sync",
+   "hosted": true
   },
   {
    "path": "options.txt",

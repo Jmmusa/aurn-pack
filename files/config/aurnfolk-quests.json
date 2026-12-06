@@ -78,6 +78,16 @@
      "starts": "gk3",
      "after": "gk2",
      "path": "grokh"
+    },
+    {
+     "id": "q_hv_berserker",
+     "label": "Teach me the red rage.",
+     "lines": [
+      "The red rage comes up in Grokh like the tide. Ukka says it drowns everyone else. He will let you swim in it once.",
+      "Only one heavy discipline ever settles in a body not born to it. Choose well."
+     ],
+     "starts": "hv_berserker",
+     "path": "!barbarian|grokh"
     }
    ]
   },
@@ -442,6 +452,15 @@
      ],
      "starts": "hua_d2",
      "after": "hua_d1"
+    },
+    {
+     "id": "q_hua_d3",
+     "label": "I ask for the Core Trial",
+     "lines": [
+      "Master Hoen says an Inner Disciple of Mount Hua may ask for the Core Trial: three senior disciples, one after another, in the hall's yard. They will not kill you. They will try very hard to make you wish they had."
+     ],
+     "starts": "hua_d3",
+     "after": "hua_d2"
     }
    ]
   },
@@ -4622,6 +4641,15 @@
      ],
      "starts": "emei_d2",
      "after": "emei_d1"
+    },
+    {
+     "id": "q_emei_d3",
+     "label": "I ask for the Core Trial",
+     "lines": [
+      "Mother Jingxuan says an Inner Disciple of Emei may ask for the Core Trial: three senior disciples, one after another, in the hall's yard. They will not kill you. They will try very hard to make you wish they had."
+     ],
+     "starts": "emei_d3",
+     "after": "emei_d2"
     }
    ]
   },
@@ -4655,6 +4683,15 @@
      ],
      "starts": "namgung_d2",
      "after": "namgung_d1"
+    },
+    {
+     "id": "q_namgung_d3",
+     "label": "I ask for the Core Trial",
+     "lines": [
+      "Namgung Hwang says an Inner Disciple of the Namgung Clan may ask for the Core Trial: three senior disciples, one after another, in the hall's yard. They will not kill you. They will try very hard to make you wish they had."
+     ],
+     "starts": "namgung_d3",
+     "after": "namgung_d2"
     }
    ]
   },
@@ -4688,6 +4725,248 @@
      ],
      "starts": "azure_d2",
      "after": "azure_d1"
+    },
+    {
+     "id": "q_azure_d3",
+     "label": "I ask for the Core Trial",
+     "lines": [
+      "Lan Qiye says an Inner Disciple of the Azure Sect may ask for the Core Trial: three senior disciples, one after another, in the hall's yard. They will not kill you. They will try very hard to make you wish they had."
+     ],
+     "starts": "azure_d3",
+     "after": "azure_d2"
+    }
+   ]
+  },
+  {
+   "id": "gu_hanxue",
+   "name": "Elder Gu Hanxue",
+   "dim": "minecraft:overworld",
+   "pos": [
+    -7268,
+    266,
+    -4772
+   ],
+   "greet": [
+    "You walked a long way to look at a ruined man. Look, then. The cracks are where the power came in.",
+    "The righteous sects will spit when they see you with me. Let them."
+   ],
+   "topics": [
+    {
+     "id": "q_hs_demonic_1",
+     "label": "Ask to be taught",
+     "lines": [
+      "Stand in the ring and face your own reflection. If you kneel, you were never meant for this. Know this too: the righteous will turn on you."
+     ],
+     "starts": "hs_demonic_1"
+    },
+    {
+     "id": "q_hs_demonic_2",
+     "label": "Teach me more",
+     "lines": [
+      "Bring Elder Gu three blood-red fungi from the Nether, the old blood-qi offering"
+     ],
+     "starts": "hs_demonic_2",
+     "after": "hs_demonic_1"
+    },
+    {
+     "id": "q_hs_demonic_3",
+     "label": "Teach me more",
+     "lines": [
+      "Break three wither skeletons, and let the heart-demon taste it"
+     ],
+     "starts": "hs_demonic_3",
+     "after": "hs_demonic_2"
+    },
+    {
+     "id": "q_hs_demonic_4",
+     "label": "What is the last lesson?",
+     "lines": [
+      "There is nothing left to teach but one thing: how a master of this art dies. It does not pass by gift. It passes by blood. Draw, and do not hold back - I won't."
+     ],
+     "starts": "hs_demonic_4",
+     "after": "hs_demonic_3"
+    }
+   ]
+  },
+  {
+   "id": "mother_lian",
+   "name": "Old Mother Lian",
+   "dim": "minecraft:overworld",
+   "pos": [
+    -884,
+    96,
+    1516
+   ],
+   "greet": [
+    "Don't touch the cups. Or the door handle. Sit. You're alive because I was curious who'd find me.",
+    "The birds keep dying in my garden. I keep planting it."
+   ],
+   "topics": [
+    {
+     "id": "q_hs_poison_1",
+     "label": "Ask to be taught",
+     "lines": [
+      "Stand in the ring. My little ones will bite. Don't die of it."
+     ],
+     "starts": "hs_poison_1"
+    },
+    {
+     "id": "q_hs_poison_2",
+     "label": "Teach me more",
+     "lines": [
+      "Bring Old Mother Lian five poisonous potatoes for her pot"
+     ],
+     "starts": "hs_poison_2",
+     "after": "hs_poison_1"
+    },
+    {
+     "id": "q_hs_poison_3",
+     "label": "Teach me more",
+     "lines": [
+      "Bring Old Mother Lian five spider eyes"
+     ],
+     "starts": "hs_poison_3",
+     "after": "hs_poison_2"
+    },
+    {
+     "id": "q_hs_poison_4",
+     "label": "Is there more?",
+     "lines": [
+      "Everyone I ever taught said they had learned. Show me. My failed students still walk the valley - after a fashion. Put them down, and my jade widows with them, and don't you dare die of it."
+     ],
+     "starts": "hs_poison_4",
+     "after": "hs_poison_3"
+    }
+   ]
+  },
+  {
+   "id": "yun_qingtian",
+   "name": "Hermit Yun Qingtian",
+   "dim": "minecraft:overworld",
+   "pos": [
+    -164,
+    408,
+    2476
+   ],
+   "greet": [
+    "Sit. The mountain is in no hurry, and neither am I. You came for the steps.",
+    "The stars wrote your name in the north last night. Badly."
+   ],
+   "topics": [
+    {
+     "id": "q_hs_heavenly_1",
+     "label": "Ask to be taught",
+     "lines": [
+      "Stand in the ring. My shadow will test you. Breathe slowly; the stars are watching."
+     ],
+     "starts": "hs_heavenly_1"
+    },
+    {
+     "id": "q_hs_heavenly_2",
+     "label": "Teach me more",
+     "lines": [
+      "Cut three phantoms out of the night sky, under the Dipper"
+     ],
+     "starts": "hs_heavenly_2",
+     "after": "hs_heavenly_1"
+    },
+    {
+     "id": "q_hs_heavenly_3",
+     "label": "Teach me more",
+     "lines": [
+      "Cut five more phantoms when the stars are high"
+     ],
+     "starts": "hs_heavenly_3",
+     "after": "hs_heavenly_2"
+    },
+    {
+     "id": "q_hs_heavenly_4",
+     "label": "You look far away, master.",
+     "lines": [
+      "My tribulation comes tonight. Heaven sends the heart-demons first, to see if I am still tied to the world. Stand by me. If you hold, I go. If you fall, I stay, and try again in a hundred years."
+     ],
+     "starts": "hs_heavenly_4",
+     "after": "hs_heavenly_3"
+    }
+   ]
+  },
+  {
+   "id": "edric",
+   "name": "Edric Hale",
+   "dim": "minecraft:overworld",
+   "pos": [
+    -969,
+    80,
+    23
+   ],
+   "greet": [
+    "Road's clear to the next town. I walked it this morning.",
+    "Wipe your boots. Not for me. For the inn."
+   ],
+   "topics": [
+    {
+     "id": "passed_over",
+     "label": "Passed over",
+     "lines": [
+      "When the Scream broke Aurn, it marked eleven peoples. It passed over us. No gift in the blood, no curse either.",
+      "So we learned everything. Roads, inns, markets, walls. Somebody had to put the Reach back together."
+     ]
+    },
+    {
+     "id": "q_hu3",
+     "label": "How does a human become a Hero?",
+     "lines": [
+      "No seal waits in you. Nothing to open. So you build it: walk the trial of the Reach and become its Hero.",
+      "Walk it. Then come back to me."
+     ],
+     "starts": "hu3",
+     "after": "hu2",
+     "path": "human"
+    }
+   ]
+  },
+  {
+   "id": "hrothgar",
+   "name": "Hrothgar the Unbowed",
+   "dim": "minecraft:overworld",
+   "pos": [
+    -1410,
+    80,
+    -6230
+   ],
+   "greet": [
+    "You stand in the ring. Good. Most stop at the edge.",
+    "We bow to nothing. Not the cold, not the sea, not the Scream."
+   ],
+   "topics": [
+    {
+     "id": "unbowed",
+     "label": "The Unbowed",
+     "lines": [
+      "When the One Scream broke Aurn, the old clans were the only ones who shouted back. It did not mark us. It remembered us.",
+      "So our children are born big, slow to fall and quick to anger. No walls, no roads. The axe, the long blade, and the feast after."
+     ]
+    },
+    {
+     "id": "q_ba3",
+     "label": "I want to walk the trial of the Unbowed.",
+     "lines": [
+      "The Unbowed are made in the snow, not born in it. Walk the trial and become the Hero of the North.",
+      "Walk it. Then come back to me."
+     ],
+     "starts": "ba3",
+     "after": "ba2",
+     "path": "barbarian"
+    },
+    {
+     "id": "q_hv_heavy_swordsman",
+     "label": "Teach me the greatsword.",
+     "lines": [
+      "Hrothgar does not teach the greatsword to the small peoples. He says it breaks them. He will let you try.",
+      "Only one heavy discipline ever settles in a body not born to it. Choose well."
+     ],
+     "starts": "hv_heavy_swordsman",
+     "path": "!barbarian|grokh"
     }
    ]
   }
@@ -4807,7 +5086,7 @@
    "id": "m2",
    "chapter": "Chapter II",
    "title": "Two Echoes",
-   "next": "sl1|dv1|fb1|em1|sy1|du1|gk1|nm1|vg1|uf1|th1|sc1|en1",
+   "next": "sl1|dv1|fb1|em1|sy1|du1|gk1|nm1|vg1|uf1|th1|sc1|en1|hu1|ba1",
    "intro": "Ukka sends you on — each to the ones who will claim you. Go together; the road is long.",
    "stages": [
     {
@@ -9555,6 +9834,228 @@
       ]
      ]
     }
+   }
+  },
+  {
+   "id": "hu1",
+   "path": "human",
+   "chapter": "Chapter III — the Reach",
+   "title": "The Roadwardens",
+   "next": "hu2",
+   "intro": "Edric Hale keeps the roads between the towns. People without an Echo keep the Reach together, he says. Today the roads are not holding.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Find Edric Hale, Warden of the Roads",
+     "npc": "edric",
+     "lines": [
+      "Human? Good. The others are always busy being their people. We're just busy.",
+      "Bandits on the east road, and the inn at the crossing hasn't had a cart in a week. Clear the road first."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Clear 12 bandits or pillagers off the roads",
+     "target": "race:bandit|minecraft:pillager",
+     "count": 12
+    },
+    {
+     "type": "bring",
+     "text": "Bring Edric 32 bread for the crossing inn",
+     "npc": "edric",
+     "item": "minecraft:bread",
+     "count": 32,
+     "lines": [
+      "Bread's the first thing a town runs out of and the last thing it forgets you brought."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Walk the road back with Edric",
+     "npc": "edric",
+     "lines": [
+      "You don't carry an Echo, so nobody will sing about you. Fine. The carts are moving again.",
+      "That's how humans are remembered: the road works, and nobody knows why."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 380,
+    "items": [
+     [
+      "minecraft:emerald",
+      12
+     ]
+    ],
+    "commands": [
+     "give {player} magistuarmory:gambeson_chestplate[minecraft:custom_name='{\"text\":\"Roadwarden Coat\",\"color\":\"#C9A86A\",\"italic\":false}',minecraft:lore=['{\"text\":\"Patched at every inn between here and the coast.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"roadwarden_coat\"},minecraft:enchantments={levels:{\"minecraft:unbreaking\":2}}] 1",
+     "give {player} magistuarmory:gambeson_boots[minecraft:custom_name='{\"text\":\"Roadwarden Boots\",\"color\":\"#C9A86A\",\"italic\":false}',minecraft:lore=['{\"text\":\"They have walked the Reach twice. They can do it again.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"roadwarden_boots\"},minecraft:enchantments={levels:{\"minecraft:feather_falling\":2,\"minecraft:unbreaking\":2}}] 1"
+    ]
+   }
+  },
+  {
+   "id": "hu2",
+   "path": "human",
+   "chapter": "Chapter IV — the Reach",
+   "title": "What the Echo Passed Over",
+   "next": "m3",
+   "intro": "Edric says a human can be a Hero as surely as any marked people. It only takes learning everything the others were given.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Ask Edric how a human becomes a Hero",
+     "npc": "edric",
+     "lines": [
+      "The others are born with a fragment of the Scream. We get nothing. So we learn: the scholar's craft, the healer's, the soldier's.",
+      "Start with the soldier's. A village on the roads keeps getting raided. Hold it."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Break the raiders that keep hitting the road villages (15)",
+     "target": "minecraft:vindicator|minecraft:evoker|minecraft:pillager",
+     "count": 15
+    },
+    {
+     "type": "bring",
+     "text": "Bring Edric 8 books for the roadhouse library",
+     "npc": "edric",
+     "item": "minecraft:book",
+     "count": 8,
+     "lines": [
+      "Books. Everything we know, written down so nobody has to be born knowing it."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Edric",
+     "npc": "edric",
+     "lines": [
+      "There. You walked the whole Reach and nothing in your blood helped you. That's the point.",
+      "Now walk the Hero's trial. Hold a village, learn to enchant and to brew, and bring down the Wither. Then come back to me."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 450,
+    "items": [],
+    "grant": [
+     "aurnfolk:heroes/human/trial#reach"
+    ],
+    "commands": [
+     "give {player} magistuarmory:kettlehat[minecraft:custom_name='{\"text\":\"Roadwarden Kettle Hat\",\"color\":\"#C9A86A\",\"italic\":false}',minecraft:lore=['{\"text\":\"Keeps the rain and the arrows off. Mostly.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"roadwarden_hat\"},minecraft:enchantments={levels:{\"minecraft:protection\":2,\"minecraft:unbreaking\":2}}] 1",
+     "give {player} minecraft:iron_sword[minecraft:custom_name='{\"text\":\"Edric Hale\\'s Road-Sword\",\"color\":\"#C9A86A\",\"italic\":false}',minecraft:lore=['{\"text\":\"Notched from a hundred bandit ambushes. Still straight.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"edrics_road_sword\"},minecraft:enchantments={levels:{\"minecraft:sharpness\":3,\"minecraft:unbreaking\":3,\"minecraft:looting\":1}}] 1"
+    ]
+   }
+  },
+  {
+   "id": "ba1",
+   "path": "barbarian",
+   "chapter": "Chapter III — the North",
+   "title": "The Ring at the Hill-Hold",
+   "next": "ba2",
+   "intro": "Hrothgar the Unbowed keeps the fighting ring at the Hill-Hold. Every Barbarian stands in it once. You haven't yet.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Find Hrothgar the Unbowed at the Hill-Hold",
+     "npc": "hrothgar",
+     "lines": [
+      "You have the shoulders for it. Let's see the rest.",
+      "The ring opens at the first snow. Before that, prove you can feed a hall: the wolves have been at our herds."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Drive off 8 wolves or bears from the Hill-Hold herds",
+     "target": "minecraft:wolf|minecraft:polar_bear",
+     "count": 8
+    },
+    {
+     "type": "bring",
+     "text": "Bring Hrothgar 24 cooked beef for the hall",
+     "npc": "hrothgar",
+     "item": "minecraft:cooked_beef",
+     "count": 24,
+     "lines": [
+      "Meat. Good. A Barbarian who can't feed the hall isn't one."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Stand in the ring",
+     "npc": "hrothgar",
+     "lines": [
+      "Now roar. Not at me. At the sky, where the Scream came from.",
+      "...There. It didn't answer. It never does. But the hall heard you."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 380,
+    "items": [
+     [
+      "minecraft:cooked_beef",
+      16
+     ]
+    ],
+    "grant": [
+     "aurnfolk:heroes/barbarian/trial#hillhold"
+    ],
+    "commands": [
+     "give {player} minecraft:leather_chestplate[minecraft:custom_name='{\"text\":\"Clan Furs\",\"color\":\"#B0412E\",\"italic\":false}',minecraft:lore=['{\"text\":\"Wolf and bear, stitched by the hall fire.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"clan_furs\"},minecraft:dyed_color={rgb:8018490},minecraft:attribute_modifiers={modifiers:[{type:\"minecraft:generic.armor\",id:\"aurnfolk:clan_furs_armor\",amount:6d,operation:\"add_value\",slot:\"chest\"},{type:\"minecraft:generic.armor_toughness\",id:\"aurnfolk:clan_furs_armor_toughness\",amount:1d,operation:\"add_value\",slot:\"chest\"},{type:\"minecraft:generic.max_health\",id:\"aurnfolk:clan_furs_max_health\",amount:4d,operation:\"add_value\",slot:\"chest\"}]}] 1",
+     "give {player} darkagesarmory:steel_small_broadaxe[minecraft:custom_name='{\"text\":\"Hill-Hold Hand-Axe\",\"color\":\"#B0412E\",\"italic\":false}',minecraft:lore=['{\"text\":\"Every child of the clans gets one. Most keep it.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"hillhold_hand_axe\"},minecraft:enchantments={levels:{\"minecraft:sharpness\":2,\"minecraft:unbreaking\":2}}] 1",
+     "give {player} minecraft:red_dye[minecraft:custom_name='{\"text\":\"War-Paint of the Old Clans\",\"color\":\"#D23A2A\",\"italic\":false}',minecraft:lore=['{\"text\":\"Smear it on before the fight. Strength for a minute.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"war_paint\"},minecraft:food={nutrition:0,saturation:0.0f,can_always_eat:true,eat_seconds:1.6f,effects:[{effect:{id:\"minecraft:strength\",duration:1200,amplifier:0},probability:1.0f}]}] 6"
+    ]
+   }
+  },
+  {
+   "id": "ba2",
+   "path": "barbarian",
+   "chapter": "Chapter IV — the North",
+   "title": "Unbowed",
+   "next": "m3",
+   "intro": "The Reavers raid under a Barbarian banner, and the south thinks all the north is like them. Hrothgar wants that fixed, the loud way.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Hear Hrothgar out",
+     "npc": "hrothgar",
+     "lines": [
+      "Bloodfang. They wear our furs and our paint and burn villages with it. We're not them.",
+      "Go show the south the difference. Break their raiders. Leave the villages standing."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Break 10 Bloodfang Reavers",
+     "target": "race:reaver",
+     "count": 10
+    },
+    {
+     "type": "kill",
+     "text": "Bring down 2 Ravagers the raiders ride",
+     "target": "minecraft:ravager",
+     "count": 2
+    },
+    {
+     "type": "talk",
+     "text": "Return to the Hill-Hold",
+     "npc": "hrothgar",
+     "lines": [
+      "They say a Barbarian came south and the villages are still there. Good. That's a better story than theirs.",
+      "Now the trial. Every Unbowed walks it: the Yeti of the north, a Ravager, and the Warden that sleeps under everything."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 450,
+    "items": [],
+    "commands": [
+     "give {player} darkagesarmory:fur_pillbox_cap[minecraft:custom_name='{\"text\":\"Fur Cap of the Old Clans\",\"color\":\"#B0412E\",\"italic\":false}',minecraft:lore=['{\"text\":\"Warm, ugly, and nobody laughs at it twice.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"clan_fur_cap\"},minecraft:enchantments={levels:{\"minecraft:protection\":2,\"minecraft:unbreaking\":2}}] 1",
+     "give {player} lfs_magic_fantasy:double_sharp_waraxe_greatsword[minecraft:custom_name='{\"text\":\"Skullsplitter\",\"color\":\"#B0412E\",\"italic\":false}',minecraft:lore=['{\"text\":\"Hrothgar\\'s gift to the one who showed the south the difference.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"skullsplitter\"},minecraft:enchantments={levels:{\"minecraft:sharpness\":3,\"minecraft:unbreaking\":3}}] 1",
+     "give {player} minecraft:red_dye[minecraft:custom_name='{\"text\":\"War-Paint of the Old Clans\",\"color\":\"#D23A2A\",\"italic\":false}',minecraft:lore=['{\"text\":\"Smear it on before the fight. Strength for a minute.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"war_paint\"},minecraft:food={nutrition:0,saturation:0.0f,can_always_eat:true,eat_seconds:1.6f,effects:[{effect:{id:\"minecraft:strength\",duration:1200,amplifier:0},probability:1.0f}]}] 6"
+    ]
    }
   },
   {
@@ -21035,6 +21536,15 @@
      "count": 6
     },
     {
+     "type": "trial",
+     "npc": "hoen",
+     "target": "mount_hua",
+     "text": "Pass Master Hoen's trial (talk to them to begin; stay inside the ring)",
+     "lines": [
+      "Then show me. Three waves of my disciples. Stay inside the ring, and do not let them put you down."
+     ]
+    },
+    {
      "type": "talk",
      "text": "Return to Master Hoen",
      "npc": "hoen",
@@ -21110,6 +21620,15 @@
      "text": "Lay 16 of the restless dead to rest at the mountain's foot",
      "target": "minecraft:zombie|minecraft:husk|minecraft:drowned",
      "count": 16
+    },
+    {
+     "type": "trial",
+     "npc": "jingxuan",
+     "target": "emei",
+     "text": "Pass Mother Jingxuan's trial (talk to them to begin; stay inside the ring)",
+     "lines": [
+      "Then show me. Three waves of my disciples. Stay inside the ring, and do not let them put you down."
+     ]
     },
     {
      "type": "talk",
@@ -21194,6 +21713,15 @@
      ]
     },
     {
+     "type": "trial",
+     "npc": "namgung",
+     "target": "namgung",
+     "text": "Pass Namgung Hwang's trial (talk to them to begin; stay inside the ring)",
+     "lines": [
+      "Then show me. Three waves of my disciples. Stay inside the ring, and do not let them put you down."
+     ]
+    },
+    {
      "type": "talk",
      "text": "Kneel before the Patriarch",
      "npc": "namgung",
@@ -21270,6 +21798,15 @@
      "count": 4
     },
     {
+     "type": "trial",
+     "npc": "lanqiye",
+     "target": "azure",
+     "text": "Pass Lan Qiye's trial (talk to them to begin; stay inside the ring)",
+     "lines": [
+      "Then show me. Three waves of my disciples. Stay inside the ring, and do not let them put you down."
+     ]
+    },
+    {
      "type": "talk",
      "text": "Return to Lan Qiye",
      "npc": "lanqiye",
@@ -21287,6 +21824,881 @@
      ]
     ],
     "message": "A martial manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hua_d3",
+   "chapter": "Sects",
+   "title": "Mount Hua: the Core Trial",
+   "intro": "Master Hoen says an Inner Disciple of Mount Hua may ask for the Core Trial: three senior disciples, one after another, in the hall's yard. They will not kill you. They will try very hard to make you wish they had.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Tell Master Hoen you are ready",
+     "npc": "hoen",
+     "lines": [
+      "Then go out to the yard. Do not hold back; they won't."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Spar with the three senior disciples of Mount Hua in the yard (they stop short of killing)",
+     "target": "aurnfolk:fallen",
+     "count": 3,
+     "dim": "minecraft:overworld",
+     "npc": "hoen",
+     "r": 40,
+     "summon": [
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of Mount Hua",
+       70
+      ],
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of Mount Hua",
+       70
+      ],
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of Mount Hua",
+       70
+      ]
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Master Hoen",
+     "npc": "hoen",
+     "lines": [
+      "Three seniors, and you are still standing. You are a Core Disciple of Mount Hua now. Take the Plum Blossom Sword - the sect's own blade. Carry it well; people will know where you learned."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1500,
+    "items": [],
+    "message": "The Plum Blossom Sword is yours: the sword of Mount Hua.",
+    "commands": [
+     "aurnrank sword {player} hua"
+    ]
+   }
+  },
+  {
+   "id": "emei_d3",
+   "chapter": "Sects",
+   "title": "Emei: the Core Trial",
+   "intro": "Mother Jingxuan says an Inner Disciple of Emei may ask for the Core Trial: three senior disciples, one after another, in the hall's yard. They will not kill you. They will try very hard to make you wish they had.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Tell Mother Jingxuan you are ready",
+     "npc": "jingxuan",
+     "lines": [
+      "Then go out to the yard. Do not hold back; they won't."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Spar with the three senior disciples of Emei in the yard (they stop short of killing)",
+     "target": "aurnfolk:fallen",
+     "count": 3,
+     "dim": "minecraft:overworld",
+     "npc": "jingxuan",
+     "r": 40,
+     "summon": [
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of Emei",
+       70
+      ],
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of Emei",
+       70
+      ],
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of Emei",
+       70
+      ]
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Mother Jingxuan",
+     "npc": "jingxuan",
+     "lines": [
+      "Three seniors, and you are still standing. You are a Core Disciple of Emei now. Take the Emei Lotus Blade - the sect's own blade. Carry it well; people will know where you learned."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1500,
+    "items": [],
+    "message": "The Emei Lotus Blade is yours: the sword of Emei.",
+    "commands": [
+     "aurnrank sword {player} emei"
+    ]
+   }
+  },
+  {
+   "id": "namgung_d3",
+   "chapter": "Sects",
+   "title": "The Namgung Clan: the Core Trial",
+   "intro": "Namgung Hwang says an Inner Disciple of the Namgung Clan may ask for the Core Trial: three senior disciples, one after another, in the hall's yard. They will not kill you. They will try very hard to make you wish they had.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Tell Namgung Hwang you are ready",
+     "npc": "namgung",
+     "lines": [
+      "Then go out to the yard. Do not hold back; they won't."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Spar with the three senior disciples of the Namgung Clan in the yard (they stop short of killing)",
+     "target": "aurnfolk:fallen",
+     "count": 3,
+     "dim": "minecraft:overworld",
+     "npc": "namgung",
+     "r": 40,
+     "summon": [
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of the Namgung Clan",
+       70
+      ],
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of the Namgung Clan",
+       70
+      ],
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of the Namgung Clan",
+       70
+      ]
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Namgung Hwang",
+     "npc": "namgung",
+     "lines": [
+      "Three seniors, and you are still standing. You are a Core Disciple of the Namgung Clan now. Take the Namgung Sky-Cutter - the sect's own blade. Carry it well; people will know where you learned."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1500,
+    "items": [],
+    "message": "The Namgung Sky-Cutter is yours: the sword of the Namgung Clan.",
+    "commands": [
+     "aurnrank sword {player} namgung"
+    ]
+   }
+  },
+  {
+   "id": "azure_d3",
+   "chapter": "Sects",
+   "title": "The Azure Sect: the Core Trial",
+   "intro": "Lan Qiye says an Inner Disciple of the Azure Sect may ask for the Core Trial: three senior disciples, one after another, in the hall's yard. They will not kill you. They will try very hard to make you wish they had.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Tell Lan Qiye you are ready",
+     "npc": "lanqiye",
+     "lines": [
+      "Then go out to the yard. Do not hold back; they won't."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Spar with the three senior disciples of the Azure Sect in the yard (they stop short of killing)",
+     "target": "aurnfolk:fallen",
+     "count": 3,
+     "dim": "minecraft:overworld",
+     "npc": "lanqiye",
+     "r": 40,
+     "summon": [
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of the Azure Sect",
+       70
+      ],
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of the Azure Sect",
+       70
+      ],
+      [
+       "aurnfolk:fallen",
+       "Senior Disciple of the Azure Sect",
+       70
+      ]
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Lan Qiye",
+     "npc": "lanqiye",
+     "lines": [
+      "Three seniors, and you are still standing. You are a Core Disciple of the Azure Sect now. Take the Azure Pine Sword - the sect's own blade. Carry it well; people will know where you learned."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1500,
+    "items": [],
+    "message": "The Azure Pine Sword is yours: the sword of the Azure Sect.",
+    "commands": [
+     "aurnrank sword {player} azure"
+    ]
+   }
+  },
+  {
+   "id": "hs_demonic_1",
+   "chapter": "Hidden Arts",
+   "title": "Elder Gu Hanxue: the Trial",
+   "intro": "Stand in the ring and face your own reflection. If you kneel, you were never meant for this. Know this too: the righteous will turn on you.",
+   "stages": [
+    {
+     "type": "trial",
+     "npc": "gu_hanxue",
+     "target": "demonic",
+     "text": "Pass Elder Gu Hanxue's trial (talk to them to begin; stay inside the ring)",
+     "lines": [
+      "Stand in the ring and face your own reflection. If you kneel, you were never meant for this. Know this too: the righteous will turn on you."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Elder Gu Hanxue",
+     "npc": "gu_hanxue",
+     "lines": [
+      "You stood. That is the first door. Read this - and come back when you want the second."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 800,
+    "items": [
+     [
+      "aurnskills:manual_blood_qi_furnace",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_demonic_2",
+   "chapter": "Hidden Arts",
+   "title": "Elder Gu Hanxue: the Second Door",
+   "intro": "Bring Elder Gu three blood-red fungi from the Nether, the old blood-qi offering",
+   "stages": [
+    {
+     "type": "bring",
+     "text": "Bring Elder Gu three blood-red fungi from the Nether, the old blood-qi offering",
+     "npc": "gu_hanxue",
+     "item": "minecraft:crimson_fungus",
+     "count": 3,
+     "lines": [
+      "Blood-red, and still warm. The furnace in you is lit. Here: the palm that eats souls - it pays you back in life."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1000,
+    "items": [
+     [
+      "aurnskills:manual_soul_devouring_palm",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_demonic_3",
+   "chapter": "Hidden Arts",
+   "title": "Elder Gu Hanxue: the Third Door",
+   "intro": "Break three wither skeletons, and let the heart-demon taste it",
+   "stages": [
+    {
+     "type": "kill",
+     "text": "Break three wither skeletons, and let the heart-demon taste it",
+     "target": "minecraft:wither_skeleton",
+     "count": 3
+    },
+    {
+     "type": "talk",
+     "text": "Return to Elder Gu Hanxue",
+     "npc": "gu_hanxue",
+     "lines": [
+      "It is done. Take what you came for."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1000,
+    "items": [
+     [
+      "aurnskills:manual_heart_demon_rampage",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_demonic_4",
+   "chapter": "Hidden Arts",
+   "title": "Elder Gu: the Last Lesson",
+   "intro": "There is nothing left to teach but one thing: how a master of this art dies. It does not pass by gift. It passes by blood. Draw, and do not hold back - I won't.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Hear Elder Gu Hanxue out",
+     "npc": "gu_hanxue",
+     "lines": [
+      "Draw. Ash-Fang will not let me die easily, and neither will I."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Kill Elder Gu Hanxue at his hermitage (his hound fights beside him)",
+     "target": "aurnfolk:fallen",
+     "count": 1,
+     "dim": "minecraft:overworld",
+     "npc": "gu_hanxue",
+     "r": 40,
+     "summon": [
+      [
+       "aurnfolk:fallen",
+       "Elder Gu Hanxue",
+       420
+      ]
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 2500,
+    "items": [],
+    "message": "Bloodplum lies in the snow beside him. It drinks what it cuts. Everything he was is yours now - and the righteous will know it.",
+    "commands": [
+     "aurnskills relic {player} demonic"
+    ]
+   }
+  },
+  {
+   "id": "hs_poison_1",
+   "chapter": "Hidden Arts",
+   "title": "Old Mother Lian: the Trial",
+   "intro": "Stand in the ring. My little ones will bite. Don't die of it.",
+   "stages": [
+    {
+     "type": "trial",
+     "npc": "mother_lian",
+     "target": "poison",
+     "text": "Pass Old Mother Lian's trial (talk to them to begin; stay inside the ring)",
+     "lines": [
+      "Stand in the ring. My little ones will bite. Don't die of it."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Old Mother Lian",
+     "npc": "mother_lian",
+     "lines": [
+      "You stood. That is the first door. Read this - and come back when you want the second."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 800,
+    "items": [
+     [
+      "aurnskills:manual_hundred_poison_body",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_poison_2",
+   "chapter": "Hidden Arts",
+   "title": "Old Mother Lian: the Second Door",
+   "intro": "Bring Old Mother Lian five poisonous potatoes for her pot",
+   "stages": [
+    {
+     "type": "bring",
+     "text": "Bring Old Mother Lian five poisonous potatoes for her pot",
+     "npc": "mother_lian",
+     "item": "minecraft:poisonous_potato",
+     "count": 5,
+     "lines": [
+      "Good, green ones. You'll make a fine poisoner, or a fine corpse. The palm first, then the needles."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1000,
+    "items": [
+     [
+      "aurnskills:manual_hundred_poison_palm",
+      1
+     ],
+     [
+      "aurnskills:manual_rain_of_needles",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_poison_3",
+   "chapter": "Hidden Arts",
+   "title": "Old Mother Lian: the Third Door",
+   "intro": "Bring Old Mother Lian five spider eyes",
+   "stages": [
+    {
+     "type": "bring",
+     "text": "Bring Old Mother Lian five spider eyes",
+     "npc": "mother_lian",
+     "item": "minecraft:spider_eye",
+     "count": 5,
+     "lines": [
+      "Five eyes, and you still have both of yours. The smoke, then. Vanish like I do."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1000,
+    "items": [
+     [
+      "aurnskills:manual_smoke_veil",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_poison_4",
+   "chapter": "Hidden Arts",
+   "title": "Mother Lian: the Proving",
+   "intro": "Everyone I ever taught said they had learned. Show me. My failed students still walk the valley - after a fashion. Put them down, and my jade widows with them, and don't you dare die of it.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Hear Old Mother Lian out",
+     "npc": "mother_lian",
+     "lines": [
+      "Into the ring, then. My little ones first, then my adepts - and last, my own shadow."
+     ]
+    },
+    {
+     "type": "trial",
+     "npc": "mother_lian",
+     "target": "poison_final",
+     "text": "Pass the Hundred-Poison Proving in Mother Lian's ring (talk to her to begin)",
+     "lines": [
+      "Begin. Stay inside the ring, and do not die of it."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Old Mother Lian",
+     "npc": "mother_lian",
+     "lines": [
+      "Still breathing. Good. Take Widow's Moon. Throw it, and it always comes home - like my students never do. You're the last one I teach."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 2500,
+    "items": [],
+    "message": "Widow's Moon is yours, and the Hundred-Poison art with it. Old Mother Lian will teach no one else.",
+    "commands": [
+     "aurnskills relic {player} poison"
+    ]
+   }
+  },
+  {
+   "id": "hs_heavenly_1",
+   "chapter": "Hidden Arts",
+   "title": "Hermit Yun Qingtian: the Trial",
+   "intro": "Stand in the ring. My shadow will test you. Breathe slowly; the stars are watching.",
+   "stages": [
+    {
+     "type": "trial",
+     "npc": "yun_qingtian",
+     "target": "heavenly",
+     "text": "Pass Hermit Yun Qingtian's trial (talk to them to begin; stay inside the ring)",
+     "lines": [
+      "Stand in the ring. My shadow will test you. Breathe slowly; the stars are watching."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Hermit Yun Qingtian",
+     "npc": "yun_qingtian",
+     "lines": [
+      "You stood. That is the first door. Read this - and come back when you want the second."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 800,
+    "items": [
+     [
+      "aurnskills:manual_cloud_steps",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_heavenly_2",
+   "chapter": "Hidden Arts",
+   "title": "Hermit Yun Qingtian: the Second Door",
+   "intro": "Cut three phantoms out of the night sky, under the Dipper",
+   "stages": [
+    {
+     "type": "kill",
+     "text": "Cut three phantoms out of the night sky, under the Dipper",
+     "target": "minecraft:phantom",
+     "count": 3
+    },
+    {
+     "type": "talk",
+     "text": "Return to Hermit Yun Qingtian",
+     "npc": "yun_qingtian",
+     "lines": [
+      "It is done. Take what you came for."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1000,
+    "items": [
+     [
+      "aurnskills:manual_heavenly_thunder_palm",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_heavenly_3",
+   "chapter": "Hidden Arts",
+   "title": "Hermit Yun Qingtian: the Third Door",
+   "intro": "Cut five more phantoms when the stars are high",
+   "stages": [
+    {
+     "type": "kill",
+     "text": "Cut five more phantoms when the stars are high",
+     "target": "minecraft:phantom",
+     "count": 5
+    },
+    {
+     "type": "talk",
+     "text": "Return to Hermit Yun Qingtian",
+     "npc": "yun_qingtian",
+     "lines": [
+      "It is done. Take what you came for."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1000,
+    "items": [
+     [
+      "aurnskills:manual_seven_stars_sword",
+      1
+     ]
+    ],
+    "message": "A hidden manual: right-click it to study the art."
+   }
+  },
+  {
+   "id": "hs_heavenly_4",
+   "chapter": "Hidden Arts",
+   "title": "The Star-Reader's Ascension",
+   "intro": "My tribulation comes tonight. Heaven sends the heart-demons first, to see if I am still tied to the world. Stand by me. If you hold, I go. If you fall, I stay, and try again in a hundred years.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Hear Hermit Yun Qingtian out",
+     "npc": "yun_qingtian",
+     "lines": [
+      "Here they come. Do not look at their faces."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Guard Yun Qingtian through his tribulation: cut down the heart-demons and the shades",
+     "target": "minecraft:phantom|minecraft:vex",
+     "count": 5,
+     "dim": "minecraft:overworld",
+     "npc": "yun_qingtian",
+     "r": 40,
+     "summon": [
+      [
+       "minecraft:vex",
+       "Heart-Demon",
+       30
+      ],
+      [
+       "minecraft:vex",
+       "Heart-Demon",
+       30
+      ],
+      [
+       "minecraft:vex",
+       "Heart-Demon",
+       30
+      ],
+      [
+       "minecraft:phantom",
+       "Tribulation Shade",
+       40
+      ],
+      [
+       "minecraft:phantom",
+       "Tribulation Shade",
+       40
+      ]
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Hermit Yun Qingtian",
+     "npc": "yun_qingtian",
+     "lines": [
+      "It is enough. Tianshu is yours, the Seven-Star Thunder Sword, and the sword-flight with it - I teach it once under heaven, and it was you. Look up when I am gone. I will be the new one."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 2500,
+    "items": [],
+    "message": "Yun Qingtian rises into the light and does not come down. Tianshu is yours, and the sky.",
+    "commands": [
+     "aurnskills relic {player} heavenly",
+     "aurnmaster ascend yun_qingtian"
+    ]
+   }
+  },
+  {
+   "id": "hu3",
+   "path": "human",
+   "chapter": "Heroes",
+   "title": "The Ordinary Hero",
+   "intro": "Humans carry no sealed mark. A human Hero of the Reach is made, not opened.",
+   "stages": [
+    {
+     "type": "hero",
+     "text": "Walk the trial of the Reach and become its Hero (/aurnhero shows it)"
+    },
+    {
+     "type": "talk",
+     "text": "Return to Edric Hale",
+     "npc": "edric",
+     "lines": [
+      "Hero of the Reach. Ha. The innkeepers will charge you double now.",
+      "There's no light, no change in you. Just everything you learned, all of it awake at once. Every people of the Reach will feel it when you walk in."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1500,
+    "items": [
+     [
+      "minecraft:totem_of_undying",
+      1
+     ]
+    ],
+    "message": "Hero of the Reach: your Echo is fully awake (race tier IV).",
+    "commands": [
+     "give {player} magistuarmory:crusader_chestplate[minecraft:custom_name='{\"text\":\"Plate of the Ordinary Hero\",\"color\":\"#E8D9A8\",\"italic\":false}',minecraft:lore=['{\"text\":\"No Echo made it. Every town of the Reach helped pay for it.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"ordinary_hero_plate\"},minecraft:enchantments={levels:{\"minecraft:protection\":4,\"minecraft:unbreaking\":3}}] 1",
+     "give {player} minecraft:netherite_sword[minecraft:custom_name='{\"text\":\"Reachkeeper\",\"color\":\"#E8D9A8\",\"italic\":false}',minecraft:lore=['{\"text\":\"The sword of the Hero of the Reach. It answers to anyone who keeps the roads.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"reachkeeper\"},minecraft:enchantments={levels:{\"minecraft:sharpness\":5,\"minecraft:unbreaking\":3,\"minecraft:mending\":1}}] 1"
+    ]
+   }
+  },
+  {
+   "id": "ba3",
+   "path": "barbarian",
+   "chapter": "Heroes",
+   "title": "The Unbroken",
+   "intro": "Every Barbarian carries the roar. Only the Hero of the Unbowed North carries all of it.",
+   "stages": [
+    {
+     "type": "hero",
+     "text": "Walk the trial of the Unbowed and become the Hero of the North (/aurnhero shows it)"
+    },
+    {
+     "type": "talk",
+     "text": "Return to Hrothgar",
+     "npc": "hrothgar",
+     "lines": [
+      "Yeti, Ravager, Warden. And you're standing. Unbroken.",
+      "The hall will sing it. Badly. Loudly. You'll feel it in the chest: the whole roar of the north, yours now."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 1500,
+    "items": [],
+    "message": "Hero of the Unbowed North: your Echo is fully awake (race tier IV).",
+    "commands": [
+     "give {player} knightquest:warlord_helmet[minecraft:custom_name='{\"text\":\"Warlord Helm of the Old Clans\",\"color\":\"#E0B060\",\"italic\":false}',minecraft:lore=['{\"text\":\"The Hero of the Unbowed North wears it. The hall sang it on.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"warlord_helmet\"},minecraft:enchantments={levels:{\"minecraft:protection\":3,\"minecraft:unbreaking\":3}}] 1",
+     "give {player} knightquest:warlord_chestplate[minecraft:custom_name='{\"text\":\"Warlord Mail of the Old Clans\",\"color\":\"#E0B060\",\"italic\":false}',minecraft:lore=['{\"text\":\"The Hero of the Unbowed North wears it. The hall sang it on.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"warlord_chestplate\"},minecraft:enchantments={levels:{\"minecraft:protection\":3,\"minecraft:unbreaking\":3}}] 1",
+     "give {player} knightquest:warlord_leggings[minecraft:custom_name='{\"text\":\"Warlord Greaves of the Old Clans\",\"color\":\"#E0B060\",\"italic\":false}',minecraft:lore=['{\"text\":\"The Hero of the Unbowed North wears it. The hall sang it on.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"warlord_leggings\"},minecraft:enchantments={levels:{\"minecraft:protection\":3,\"minecraft:unbreaking\":3}}] 1",
+     "give {player} knightquest:warlord_boots[minecraft:custom_name='{\"text\":\"Warlord Boots of the Old Clans\",\"color\":\"#E0B060\",\"italic\":false}',minecraft:lore=['{\"text\":\"The Hero of the Unbowed North wears it. The hall sang it on.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"warlord_boots\"},minecraft:enchantments={levels:{\"minecraft:protection\":3,\"minecraft:unbreaking\":3}}] 1",
+     "give {player} lfs_magic_fantasy:mountain_smasher_greathammer[minecraft:custom_name='{\"text\":\"Hrothgar\\'s Roar\",\"color\":\"#E0B060\",\"italic\":false}',minecraft:lore=['{\"text\":\"When it lands, the sky hears the clans again.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"hrothgars_roar\"},minecraft:enchantments={levels:{\"minecraft:sharpness\":4,\"minecraft:knockback\":2,\"minecraft:unbreaking\":3}}] 1",
+     "give {player} minecraft:goat_horn[minecraft:custom_name='{\"text\":\"Feast Horn of the Hill-Hold\",\"color\":\"#B0412E\",\"italic\":false}',minecraft:lore=['{\"text\":\"Blow it after the fight. Then eat.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"feast_horn\"}] 1"
+    ]
+   }
+  },
+  {
+   "id": "hv_heavy_swordsman",
+   "path": "!barbarian|grokh",
+   "chapter": "Disciplines",
+   "title": "The Weight of Iron — Heavy Swordsman",
+   "intro": "Hrothgar does not teach the greatsword to the small peoples. He says it breaks them. He will let you try.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Ask Hrothgar the Unbowed for the Heavy Swordsman trial",
+     "npc": "hrothgar",
+     "lines": [
+      "Then carry the weight first. Then we fight.",
+      "Not born to it means you work twice. Go."
+     ]
+    },
+    {
+     "type": "bring",
+     "text": "Carry 16 blocks of iron up to the Hill-Hold",
+     "npc": "hrothgar",
+     "item": "minecraft:iron_block",
+     "count": 16,
+     "lines": [
+      "You carried that up the hill. Your back will remember. That's the first lesson."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Cut down 20 Drowned in the cold seas, the way the old raiders learned",
+     "target": "minecraft:drowned",
+     "count": 20
+    },
+    {
+     "type": "kill",
+     "text": "Break 3 Ravagers",
+     "target": "minecraft:ravager",
+     "count": 3
+    },
+    {
+     "type": "trial",
+     "npc": "hrothgar",
+     "target": "heavy_swordsman",
+     "text": "Pass Hrothgar the Unbowed's trial: four hard waves where you stand (talk to Hrothgar the Unbowed to begin)",
+     "lines": [
+      "Then stand there. They come in four waves. Do not fall."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Hrothgar the Unbowed",
+     "npc": "hrothgar",
+     "lines": [
+      "You swing it like a borrowed thing. It is a borrowed thing. But it hits.",
+      "You'll never be born to it. Learn it anyway. That's the Heavy Swordsman's road, for your kind."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 2000,
+    "items": [],
+    "message": "Heavy Swordsman: the discipline is yours, at a non-native's proficiency (70%).",
+    "commands": [
+     "give {player} epicfight:diamond_greatsword[minecraft:custom_name='{\"text\":\"Weight of the Hill-Hold\",\"color\":\"#9AA7B0\",\"italic\":false}',minecraft:lore=['{\"text\":\"A greatsword for one not born to it. It is heavy on purpose.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"weight_of_the_hillhold\"},minecraft:enchantments={levels:{\"minecraft:sharpness\":3,\"minecraft:unbreaking\":3}}] 1"
+    ]
+   }
+  },
+  {
+   "id": "hv_berserker",
+   "path": "!barbarian|grokh",
+   "chapter": "Disciplines",
+   "title": "The Weight of Iron — Berserker",
+   "intro": "The red rage comes up in Grokh like the tide. Ukka says it drowns everyone else. He will let you swim in it once.",
+   "stages": [
+    {
+     "type": "talk",
+     "text": "Ask Ukka Old-Tusk for the Berserker trial",
+     "npc": "ukka",
+     "lines": [
+      "Then carry the weight first. Then we fight.",
+      "Not born to it means you work twice. Go."
+     ]
+    },
+    {
+     "type": "bring",
+     "text": "Bring Ukka 8 blocks of raw iron, carried, not carted",
+     "npc": "ukka",
+     "item": "minecraft:raw_iron_block",
+     "count": 8,
+     "lines": [
+      "Hrm. You carried it. Small arms. Big stubborn."
+     ]
+    },
+    {
+     "type": "kill",
+     "text": "Wade through 15 Wither Skeletons",
+     "target": "minecraft:wither_skeleton",
+     "count": 15
+    },
+    {
+     "type": "kill",
+     "text": "Face the Warden, and kill it",
+     "target": "minecraft:warden",
+     "count": 1
+    },
+    {
+     "type": "trial",
+     "npc": "ukka",
+     "target": "heavy_berserker",
+     "text": "Pass Ukka Old-Tusk's trial: four hard waves where you stand (talk to Ukka Old-Tusk to begin)",
+     "lines": [
+      "Then stand there. They come in four waves. Do not fall."
+     ]
+    },
+    {
+     "type": "talk",
+     "text": "Return to Ukka Old-Tusk",
+     "npc": "ukka",
+     "lines": [
+      "Your eyes went red. Hrm. Then they came back. That's the hard part.",
+      "Grokh never come back from it. You did. So you'll only ever have a little of it. A little is plenty."
+     ]
+    }
+   ],
+   "reward": {
+    "xp": 2000,
+    "items": [],
+    "message": "Berserker: the discipline is yours, at a non-native's proficiency (70%).",
+    "commands": [
+     "give {player} darkagesarmory:steel_falkoping_axe[minecraft:custom_name='{\"text\":\"Red Tide\",\"color\":\"#D23A2A\",\"italic\":false}',minecraft:lore=['{\"text\":\"Ukka says it rises in you like the sea. Let it, a little.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"red_tide\"},minecraft:enchantments={levels:{\"minecraft:sharpness\":3,\"minecraft:unbreaking\":3}}] 1",
+     "give {player} minecraft:red_dye[minecraft:custom_name='{\"text\":\"War-Paint of the Old Clans\",\"color\":\"#D23A2A\",\"italic\":false}',minecraft:lore=['{\"text\":\"Smear it on before the fight. Strength for a minute.\",\"color\":\"gray\",\"italic\":true}'],minecraft:custom_data={aurn_gear:\"war_paint\"},minecraft:food={nutrition:0,saturation:0.0f,can_always_eat:true,eat_seconds:1.6f,effects:[{effect:{id:\"minecraft:strength\",duration:1200,amplifier:0},probability:1.0f}]}] 8"
+    ]
    }
   }
  ],
